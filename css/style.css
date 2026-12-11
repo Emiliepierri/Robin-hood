@@ -1343,7 +1343,89 @@ h6 {
 
 /* Historien */
 
+/* Hero */
 
+.hero {
+    height: 550px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.robin-logo {
+    width: 250px;
+    max-width: 80%;
+}
+
+/* Den modige Robin Hood */
+
+.story {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.story-container {
+    padding: 40px 25px;
+}
+
+.story-text h2 {
+    font-size: 32px;
+}
+
+.story-text p {
+    font-size: 16px;
+}
+
+.story-feather {
+    width: 80px;
+    top: -20px;
+    left: -10px;
+}
+
+/* Karaktererne */
+
+.character-container h2 {
+    font-size: 32px;
+}
+
+.character-box {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.character-card {
+    grid-column: span 1;
+    padding: 15px;
+}
+
+.character-card img {
+    width: 70px;
+    height: 70px;
+}
+
+.character-card h3 {
+    font-size: 22px;
+}
+
+.character-card p {
+    font-size: 16px;
+}
+
+/* Oplev eventyret */
+
+.experience {
+    margin: 40px auto;
+}
+
+.experience-line {
+    margin-bottom: 30px;
+}
+
+.experience .ticket-button {
+    font-size: 18px;
+    padding: 12px 20px;
+}
 
 
 /* Footer - mobile */
