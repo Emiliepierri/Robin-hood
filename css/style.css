@@ -925,7 +925,7 @@ h6 {
     width: 110%;
     height: auto;
     display: block;
-    margin-left: -5%;
+    margin-left: -6%;
     background-image: url("../images/frontpage-paperback.png");
     background-size: cover;
     background-position: center;
@@ -1015,6 +1015,12 @@ h6 {
         --width-12col: 100%;
     }
  
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
     * {
     box-sizing: border-box;
 }
