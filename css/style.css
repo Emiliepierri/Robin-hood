@@ -744,7 +744,7 @@ h6 {
     background-size: cover;
     background-position: center;
 
-    
+
 
     display: flex;
     flex-direction: column;
@@ -1011,11 +1011,11 @@ h6 {
 
 /* Responsive web design (mobile) : Allti' ned'est */
 /* RMD start */
-@media (width <= 768px) {
-    :root { 
+@media (width <=768px) {
+    :root {
         --width-12col: 100%;
     }
- 
+
     html,
     body {
         width: 100%;
@@ -1023,21 +1023,22 @@ h6 {
     }
 
     * {
-    box-sizing: border-box;
-}
-      /* Navigation */
+        box-sizing: border-box;
+    }
+
+    /* Navigation */
 
     .menu-container {
-        display:none;
+        display: none;
 
     }
 
     .hamburger-menu {
-        display:block;
+        display: block;
     }
 
     .mobile-menu {
-        position:fixed;
+        position: fixed;
         top: 0;
         right: 0;
         height: 100%;
@@ -1047,15 +1048,14 @@ h6 {
         z-index: 1000;
         display: block;
         visibility: hidden;
-        transition: transform 0.8s ease-in-out, opacity 0.8s ease-in-out;
+        transition: transform 0.8s ease-in-out, visibility 0.8s;
     }
 
     .mobile-menu.open {
         visibility: visible;
-        opacity: 1;
         transform: translateX(0);
-        transition: transform 0.8s ease-in-out, opacity 0.8s ease-in-out;
     }
+
 
     .mobile-menu ul {
         padding: 0;
@@ -1079,116 +1079,116 @@ h6 {
         text-transform: uppercase;
     }
 
-/* Frontpage hero */
+    /* Frontpage hero */
 
-.frontpage-hero {
-    width: 100%;
-    height: 550px;
-    background-position: center;
-}
+    .frontpage-hero {
+        width: 100%;
+        height: 550px;
+        background-position: center;
+    }
 
-.hero-content {
-    grid-column: 2 / span 10;
-    text-align: center;
-}
+    .hero-content {
+        grid-column: 2 / span 10;
+        text-align: center;
+    }
 
-.frontpage-hero .hero-logo {
-    width: 250px;
-    max-width: 100%;
-    height: auto;
-}
+    .frontpage-hero .hero-logo {
+        width: 250px;
+        max-width: 100%;
+        height: auto;
+    }
 
-.hero-subtitle {
-    font-size: 22px;
-}
+    .hero-subtitle {
+        font-size: 22px;
+    }
 
-.frontpage-hero-info {
-    font-size: 16px;
-    gap: 8px;
-}
+    .frontpage-hero-info {
+        font-size: 16px;
+        gap: 8px;
+    }
 
 
 
 
 
-/* Paper edge*/
+    /* Paper edge*/
 
 
-.paper-edge {
-    height: 40px;
-}
+    .paper-edge {
+        height: 40px;
+    }
 
 
-/* Frontpage - Intro */
+    /* Frontpage - Intro */
 
-.intro {
-    padding: 0 20px;
-}
+    .intro {
+        padding: 0 20px;
+    }
 
-.intro h2 {
-    font-size: 32px;
-    padding-top: 40px;
-}
+    .intro h2 {
+        font-size: 32px;
+        padding-top: 40px;
+    }
 
-.intro p {
-    font-size: 16px;
-}
+    .intro p {
+        font-size: 16px;
+    }
 
-.intro-icons {
-    flex-direction: column;
-    align-items: center;
-}
+    .intro-icons {
+        flex-direction: column;
+        align-items: center;
+    }
 
-.intro-icon {
-    width: 100%;
-}
+    .intro-icon {
+        width: 100%;
+    }
 
-.intro-icon:not(:last-child) {
-    border-right: none;
-}
+    .intro-icon:not(:last-child) {
+        border-right: none;
+    }
 
 
-/* Frontpage - Video */
+    /* Frontpage - Video */
 
 
-/* Frontpage - Adventure */
+    /* Frontpage - Adventure */
 
-.adventure-cards {
-    flex-direction: column;
-    align-items: center;
-}
+    .adventure-cards {
+        flex-direction: column;
+        align-items: center;
+    }
 
-.adventure-card {
-    width: 85%;
-}
+    .adventure-card {
+        width: 85%;
+    }
 
-.adventure h2 {
-    font-size: 32px;
-}
+    .adventure h2 {
+        font-size: 32px;
+    }
 
 
-/* Frontpage - About Skarntyden */
+    /* Frontpage - About Skarntyden */
 
-.about-content {
-    flex-direction: column;
-    padding: 0 20px;
-    gap: 20px;
-}
+    .about-content {
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 20px;
+    }
 
-.about-skarntyden h2 {
-    font-size: 32px;
-    text-align: center;
-}
+    .about-skarntyden h2 {
+        font-size: 32px;
+        text-align: center;
+    }
 
-.about-text h3 {
-    font-size: 24px;
-    text-align: left;
-    margin-bottom: 15px;
-}
+    .about-text h3 {
+        font-size: 24px;
+        text-align: left;
+        margin-bottom: 15px;
+    }
 
-.about-text p {
-    font-size: 16px;
-}
+    .about-text p {
+        font-size: 16px;
+    }
 
 
 
@@ -1196,157 +1196,157 @@ h6 {
 
 
 
-/* Praktisk info */
+    /* Praktisk info */
 
-/* Hero */
+    /* Hero */
 
-.hero-info {
-    height: 550px;
-}
+    .hero-info {
+        height: 550px;
+    }
 
-.hero-info .hero-logo {
-    width: 250px;
-    max-width: 80%;
-}
+    .hero-info .hero-logo {
+        width: 250px;
+        max-width: 80%;
+    }
 
-/* Informationsbokse */
+    /* Informationsbokse */
 
-.info-container {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    font-size: 20px;
-}
+    .info-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        font-size: 20px;
+    }
 
-.info-box {
-    grid-column: span 1;
-    padding: 20px;
-}
+    .info-box {
+        grid-column: span 1;
+        padding: 20px;
+    }
 
-.info-box svg {
-    width: 80px;
-    height: 80px;
-}
+    .info-box svg {
+        width: 80px;
+        height: 80px;
+    }
 
-/* Spilletider */
+    /* Spilletider */
 
-.showtimes h2 {
-    font-size: 32px;
-}
+    .showtimes h2 {
+        font-size: 32px;
+    }
 
-.show {
-    padding: 15px 20px;
-}
+    .show {
+        padding: 15px 20px;
+    }
 
-.show p {
-    font-size: 16px;
-}
+    .show p {
+        font-size: 16px;
+    }
 
-.show-duration {
-    font-size: 16px;
-}
+    .show-duration {
+        font-size: 16px;
+    }
 
-.show-duration svg {
-    width: 25px;
-    height: 25px;
-}
+    .show-duration svg {
+        width: 25px;
+        height: 25px;
+    }
 
-/* Planlæg dit besøg */
+    /* Planlæg dit besøg */
 
-.visit h2 {
-    font-size: 32px;
-}
+    .visit h2 {
+        font-size: 32px;
+    }
 
-.visit-text {
-    font-size: 16px;
-}
+    .visit-text {
+        font-size: 16px;
+    }
 
-.visit-container {
-    grid-template-columns: 1fr;
-    gap: 20px;
-}
+    .visit-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 
-.visit-box {
-    grid-column: span 1;
-    padding: 20px;
-}
+    .visit-box {
+        grid-column: span 1;
+        padding: 20px;
+    }
 
-.visit-box p {
-    font-size: 16px;
-}
+    .visit-box p {
+        font-size: 16px;
+    }
 
-.visit-box svg {
-    width: 60px;
-    height: 60px;
-}
+    .visit-box svg {
+        width: 60px;
+        height: 60px;
+    }
 
-/* Billetter */
+    /* Billetter */
 
-.ticket {
-    width: 90%;
-    margin: 40px auto;
-}
+    .ticket {
+        width: 90%;
+        margin: 40px auto;
+    }
 
-.ticket-container {
-    flex-direction: column-reverse;
-    padding: 60px 30px;
-    text-align: center;
-    gap: 20px;
-}
+    .ticket-container {
+        flex-direction: column-reverse;
+        padding: 60px 30px;
+        text-align: center;
+        gap: 20px;
+    }
 
-.ticket-text,
-.ticket-price {
-    width: 100%;
-}
+    .ticket-text,
+    .ticket-price {
+        width: 100%;
+    }
 
-.ticket-text h2 {
-    font-size: 32px;
-}
+    .ticket-text h2 {
+        font-size: 32px;
+    }
 
-.ticket-text p {
-    font-size: 16px;
-}
+    .ticket-text p {
+        font-size: 16px;
+    }
 
-.ticket-price p {
-    font-size: 32px;
-}
+    .ticket-price p {
+        font-size: 32px;
+    }
 
-.ticket-img {
-    width: 120px;
-}
+    .ticket-img {
+        width: 120px;
+    }
 
-.ticket-feather {
-    width: 80px;
-    left: -10px;
-    top: 20px;
-}
+    .ticket-feather {
+        width: 80px;
+        left: -10px;
+        top: 20px;
+    }
 
-.ticket-text .ticket-button {
-    font-size: 18px;
-}
+    .ticket-text .ticket-button {
+        font-size: 18px;
+    }
 
-/* Ofte stillede spørgsmål */
+    /* Ofte stillede spørgsmål */
 
-.faq h2 {
-    font-size: 32px;
-}
+    .faq h2 {
+        font-size: 32px;
+    }
 
-.faq-heading {
-    gap: 10px;
-}
+    .faq-heading {
+        gap: 10px;
+    }
 
-.faq-box {
-    padding: 15px 20px;
-    border-radius: 20px;
-}
+    .faq-box {
+        padding: 15px 20px;
+        border-radius: 20px;
+    }
 
-.faq-box summary {
-    font-size: 18px;
-    gap: 15px;
-}
+    .faq-box summary {
+        font-size: 18px;
+        gap: 15px;
+    }
 
-.faq-box p {
-    font-size: 16px;
-}
+    .faq-box p {
+        font-size: 16px;
+    }
 
 
 
@@ -1356,122 +1356,122 @@ h6 {
 
 
 
-/* Historien */
+    /* Historien */
 
-/* Hero */
+    /* Hero */
 
-.hero {
-    height: 550px;
-}
+    .hero {
+        height: 550px;
+    }
 
-.hero h1 {
-    font-size: 40px;
-}
+    .hero h1 {
+        font-size: 40px;
+    }
 
-.robin-logo {
-    width: 250px;
-    max-width: 80%;
-}
+    .robin-logo {
+        width: 250px;
+        max-width: 80%;
+    }
 
-/* Den modige Robin Hood */
+    /* Den modige Robin Hood */
 
-.story {
-    width: 90%;
-    margin: 40px auto;
-}
+    .story {
+        width: 90%;
+        margin: 40px auto;
+    }
 
-.story-container {
-    padding: 60px 40px;
-}
+    .story-container {
+        padding: 60px 40px;
+    }
 
-.story-text h2 {
-    font-size: 28px;
-    text-align: center;
-}
+    .story-text h2 {
+        font-size: 28px;
+        text-align: center;
+    }
 
-.story-text p {
-    font-size: 16px;
-}
+    .story-text p {
+        font-size: 16px;
+    }
 
-.story-feather {
-    width: 80px;
-    top: 20px;
-    left: -10px;
-}
+    .story-feather {
+        width: 80px;
+        top: 20px;
+        left: -10px;
+    }
 
-/* Karaktererne */
+    /* Karaktererne */
 
-.character-container h2 {
-    font-size: 32px;
-}
+    .character-container h2 {
+        font-size: 32px;
+    }
 
-.character-box {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-}
+    .character-box {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
 
-.character-card {
-    grid-column: span 1;
-    padding: 15px;
-}
+    .character-card {
+        grid-column: span 1;
+        padding: 15px;
+    }
 
-.character-card img {
-    width: 70px;
-    height: 70px;
-}
+    .character-card img {
+        width: 70px;
+        height: 70px;
+    }
 
-.character-card h3 {
-    font-size: 22px;
-}
+    .character-card h3 {
+        font-size: 22px;
+    }
 
-.character-card p {
-    font-size: 16px;
-}
+    .character-card p {
+        font-size: 16px;
+    }
 
-/* Oplev eventyret */
+    /* Oplev eventyret */
 
-.experience {
-    margin: 40px auto;
-}
+    .experience {
+        margin: 40px auto;
+    }
 
-.experience-line {
-    margin-bottom: 30px;
-}
+    .experience-line {
+        margin-bottom: 30px;
+    }
 
-.experience .ticket-button {
-    font-size: 18px;
-    padding: 12px 20px;
-}
+    .experience .ticket-button {
+        font-size: 18px;
+        padding: 12px 20px;
+    }
 
 
-/* Footer - mobile */
+    /* Footer - mobile */
 
-.footer {
-    grid-template-columns: 1fr;
-    padding: 30px 20px;
-    text-align: center;
-    margin-top: -15px;
-}
+    .footer {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        text-align: center;
+        margin-top: -15px;
+    }
 
-.footer-about,
-.footer-navigation,
-.footer-info {
-    justify-self: center;
-    padding: 0 0 30px;
-}
+    .footer-about,
+    .footer-navigation,
+    .footer-info {
+        justify-self: center;
+        padding: 0 0 30px;
+    }
 
-.footer-trees {
-    width: 110%;
-    margin-left: -5%;
-}
+    .footer-trees {
+        width: 110%;
+        margin-left: -5%;
+    }
 
-.social-icons {
-    justify-content: center;
-}
+    .social-icons {
+        justify-content: center;
+    }
 
-.footer-info p {
-    justify-content: center;
-}
+    .footer-info p {
+        justify-content: center;
+    }
 
 
 }
